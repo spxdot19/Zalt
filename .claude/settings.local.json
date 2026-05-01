@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "WebFetch(domain:rockorager.github.io)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(zig fetch *)",
+      "Bash(zig std *)",
+      "Bash(zig env *)",
+      "Bash(grep -i \"^[Ii]o\\\\|^[Ii]o$\")",
+      "Bash(zig build *)",
+      "Bash(zig build-exe *)",
+      "Bash(cp -r /home/spxdot19/.cache/zig/p/vaxis-0.1.0-AAAAAI9zBQDeI6MkDlAzl-pXneT9hdtCL1N-EANu90cX /home/spxdot19/personal/projects/zig-application-launcher-tui/vendor/vaxis)",
+      "Bash(cp -r /home/spxdot19/.cache/zig/p/zg-0.1.0-AAAAANht7QINHOX5czqUN0FdhWZa1fvIWk0naJ_TN_7K /home/spxdot19/personal/projects/zig-application-launcher-tui/vendor/zg)",
+      "Bash(mkdir -p /tmp/test_proj)",
+      "Bash(touch /tmp/test_proj/build.zig.zon)",
+      "Bash(pacman -Si zig)",
+      "Bash(sed -n '7234,7270p' /usr/lib/zig/std/os/linux.zig)",
+      "Bash(sed -n '7398,7440p' /usr/lib/zig/std/os/linux.zig)",
+      "Bash(timeout 1 /home/spxdot19/personal/projects/zig-application-launcher-tui/zig-out/bin/zalt)",
+      "Bash(echo \"exit $?\")"
+    ]
+  }
+}

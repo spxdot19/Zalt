@@ -1,0 +1,12 @@
+.{
+    .name = .zig_application_launcher_tui,
+    .fingerprint = 0x36a6a765dc29483d,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
